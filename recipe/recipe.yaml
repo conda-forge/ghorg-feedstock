@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.11.22"
+  version: "1.11.23"
 
 package:
   name: ghorg
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/gabrie30/ghorg/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 736284074d895d1e59b1f01921549ab34c7a77f7ada6a56397e4d00099fe93c5
+  sha256: 9286917ca3e3af0a9c3257a283441d3e8885f0452835fb1c777ad364e9b0063e
 
 build:
   number: 0
